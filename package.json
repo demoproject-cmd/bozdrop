@@ -1,0 +1,21 @@
+{
+  "name": "bozdrop",
+  "version": "1.0.0",
+  "description": "AI-powered motorcycle delivery optimization",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "jest"
+  },
+  "keywords": ["ai", "delivery", "motorcycle", "logistics", "indonesia"],
+  "author": "BozDrop Team",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tailwindcss": "^3.4.0"
+  }
+}
